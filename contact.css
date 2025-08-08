@@ -1,0 +1,183 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.top1{
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    position: sticky;
+    background-color: white;
+    top: 0px;
+    z-index: 100;
+}
+
+.nos{
+    font-weight: bold;
+}
+
+.top1top{
+    display: flex;
+    gap: 80px;
+    font-size: 20px;
+}
+
+.top1top a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbar__s4 {
+    display: none;
+    cursor: pointer;
+}
+
+.nav_bar{
+    position: fixed;
+    background-color: #1D232C;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 10px;
+    z-index: 101;
+    height: 100%;
+    padding: 20px;
+    top: 0px;
+    left: -60%;
+    transition: left 0.3s ease;
+}
+
+.nav_bar_ele{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.nav_bar_ele a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.close_nav{
+    color: white;
+    display: flex;
+    justify-content: right;
+    cursor: pointer;
+}
+
+.top2{
+    margin-top: 100px;
+    background-color: #1D232C;
+    display: flex;
+    flex-direction: column;
+    justify-self:center;
+    color: #F0F0F0;
+    gap: 15px;
+    width: 75%;
+    padding: 50px;
+}
+
+.top2 div{
+    gap: 9px;
+}
+
+.top2 div input{
+    width: 90%;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.top2 div textarea{
+    width: 90%;
+    padding: 30px;
+    height: 70px;
+}
+
+.btn{
+    font-size: 20px;
+    font-weight: bold;
+    width: 4.5%;
+    background-color: #0056B3;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.top11{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.heading{
+    font-size: 65px;
+}
+
+.desc{
+    font-size: 35px;
+}
+
+.text {
+    width: 75%;
+    padding: 10px;
+    border: 3px black solid;
+}
+
+.btn1{
+    background-color: #1D232C;
+    color: #F0F0F0;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.top12{
+    background-color: #1D232C;
+    color: #F0F0F0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+    margin-top: 50px;
+}
+
+.icon{
+    display: flex;
+    gap: 30px;
+}
+
+.icon img{
+    width: 3%;
+}
+
+@media screen and (max-width:600px) {
+
+    .top1top {
+        display: none;
+    }
+
+    .navbar__s4 {
+        display: block;
+    }
+
+    .heading{
+        font-size: 40px;;
+    }
+
+    .desc{
+        font-size: 15px;
+    }
+
+    .btn{
+        width: 17%;
+    }
+}
